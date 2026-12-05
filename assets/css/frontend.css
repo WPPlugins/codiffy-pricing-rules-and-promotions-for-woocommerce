@@ -1,0 +1,18 @@
+/* Codiffy Pricing Rules and Promotions - product pages and block cart. */
+.codiffy-dpd-banner { margin: 0 0 1em; padding: 0.75em 1em; border-left: 4px solid currentColor; background: rgba(0, 0, 0, 0.04); }
+.codiffy-dpd-banner p { margin: 0.25em 0; }
+.codiffy-dpd-countdown { margin: 0 0 1em; }
+.codiffy-dpd-countdown-time { font-variant-numeric: tabular-nums; }
+.codiffy-dpd-your-price { margin: 0.75em 0; }
+.codiffy-dpd-your-price-label { font-weight: 600; }
+.codiffy-dpd-table-wrap { margin: 0 0 1.5em; }
+.codiffy-dpd-table-wrap h3 { margin: 0 0 0.5em; font-size: 1em; }
+.codiffy-dpd-table { width: 100%; max-width: 420px; border-collapse: collapse; }
+.codiffy-dpd-table th, .codiffy-dpd-table td { padding: 0.4em 0.75em; border: 1px solid rgba(0, 0, 0, 0.12); text-align: left; }
+.codiffy-dpd-table.is-horizontal { max-width: none; width: auto; }
+.codiffy-dpd-open-table { padding: 0; border: 0; background: none; color: inherit; text-decoration: underline; cursor: pointer; font: inherit; }
+.codiffy-dpd-dialog { max-width: 520px; width: calc(100% - 2em); padding: 1.5em; border: 0; border-radius: 6px; }
+.codiffy-dpd-dialog::backdrop { background: rgba(0, 0, 0, 0.5); }
+.codiffy-dpd-dialog h2 { margin-top: 0; font-size: 1.25em; }
+.codiffy-dpd-dialog form { margin-top: 1em; text-align: right; }
+.codiffy-dpd-block-saved { display: flex; justify-content: space-between; gap: 1em; padding: 0.5em 16px; font-weight: 600; }

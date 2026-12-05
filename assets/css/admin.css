@@ -1,0 +1,38 @@
+/* Codiffy Pricing Rules and Promotions - admin screen. */
+.codiffy-dpd-intro { max-width: 900px; }
+.codiffy-dpd-rules { list-style: none; margin: 16px 0 8px; padding: 0; }
+.codiffy-dpd-rule { margin: 0 0 12px; background: #fff; border: 1px solid #c3c4c7; border-left: 4px solid #df3338; border-radius: 4px; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04); }
+.codiffy-dpd-rule.is-dragging { opacity: 0.5; }
+.codiffy-dpd-rule.is-collapsed .codiffy-dpd-rule-body { display: none; }
+.codiffy-dpd-rule.is-collapsed .codiffy-dpd-toggle-body .dashicons { transform: rotate(-90deg); }
+.codiffy-dpd-rule-head { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; padding: 10px 12px; background: #f6f7f7; border-bottom: 1px solid #dcdcde; }
+.codiffy-dpd-handle { cursor: grab; color: #787c82; }
+.codiffy-dpd-rule-num { min-width: 54px; }
+.codiffy-dpd-note { flex: 1 1 240px; }
+.codiffy-dpd-note input { width: 100%; max-width: 420px; }
+.codiffy-dpd-summary { color: #50575e; font-style: italic; }
+.codiffy-dpd-rule-actions { display: flex; gap: 4px; margin-left: auto; }
+.codiffy-dpd-rule-actions .button { display: inline-flex; align-items: center; justify-content: center; min-width: 32px; padding: 0 6px; }
+.codiffy-dpd-rule-body { padding: 12px; }
+
+.codiffy-dpd-grid { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: flex-end; margin-bottom: 12px; }
+.codiffy-dpd-field { display: inline-flex; flex-direction: column; gap: 4px; min-width: 0; }
+.codiffy-dpd-field > span { font-weight: 600; font-size: 12px; color: #3c434a; }
+.codiffy-dpd-field.is-wide { flex: 1 1 320px; }
+.codiffy-dpd-field.is-wide select, .codiffy-dpd-field.is-wide input[type="text"], .codiffy-dpd-field.is-wide .select2-container { width: 100% !important; }
+.codiffy-dpd-field input[type="number"] { width: 110px; }
+.codiffy-dpd-field[hidden], .codiffy-dpd-sub[hidden], .codiffy-dpd-part[hidden], .codiffy-dpd-selector[hidden], .codiffy-dpd-days[hidden] { display: none; }
+
+.codiffy-dpd-part { margin: 0 0 12px; padding: 10px 12px; border: 1px solid #dcdcde; border-radius: 4px; min-width: 0; }
+.codiffy-dpd-part legend { font-weight: 600; padding: 0 4px; }
+.codiffy-dpd-hint { font-weight: 400; color: #646970; }
+.codiffy-dpd-sub { margin: 0 0 12px; padding: 10px 12px; background: #f6f7f7; border-radius: 4px; }
+.codiffy-dpd-sub-title { margin: 0 0 8px; color: #50575e; }
+.codiffy-dpd-list { margin: 0 0 8px; padding: 0; list-style: none; }
+.codiffy-dpd-item { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: flex-end; margin: 0 0 6px; padding: 8px 10px; background: #f6f7f7; border-radius: 3px; }
+.codiffy-dpd-selector { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: flex-end; flex: 1 1 100%; min-width: 0; }
+.codiffy-dpd-days { display: flex; flex-wrap: wrap; gap: 4px 10px; flex: 1 1 100%; }
+.codiffy-dpd-days label { white-space: nowrap; }
+.codiffy-dpd-remove-item { margin-left: auto; color: #b32d2e; align-self: center; }
+.codiffy-dpd-remove-item:hover, .codiffy-dpd-remove-item:focus { color: #8a2424; }
+.codiffy-dpd-footer { margin-top: 24px; color: #646970; }
